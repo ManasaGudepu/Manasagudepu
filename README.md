@@ -46,7 +46,7 @@ I am a passionate **Computer Science & Engineering** student with a strong drive
 
 ## 🌟 Featured Project
 
-### 🔒 [Credapy – Secure Image Steganography](https://github.com/ManasaGudepu)
+### 🔒 [Credapy – Secure Image Steganography](https://github.com/ManasaGudepu/credapy-project)
 
 **Credapy** is a web application designed to securely hide secret messages inside images using the **Least Significant Bit (LSB)** Steganography technique. It facilitates entirely secure, private communication by embedding and extracting hidden text while preserving the visual quality of the carrier image.
 
@@ -86,8 +86,11 @@ I am a passionate **Computer Science & Engineering** student with a strong drive
 ## 🤝 Connect & Keep in Touch
 
 <p align="left">
-  <a href="https://github.com/ManasaGudepu">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/ManasaGudepu" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
